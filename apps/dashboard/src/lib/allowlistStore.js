@@ -16,7 +16,7 @@ export const proofSetName = (slug) => `rwa-id-v4-${slug}-allowlist`
 export const REGISTRY_VERSION = '4'
 
 const IPFS_GATEWAYS = [
-  cid => `https://ipfs.onchain-id.id/ipfs/${cid}`,
+  cid => `https://ipfs.hectormorel.xyz/ipfs/${cid}`,
   cid => `https://gateway.pinata.cloud/ipfs/${cid}`,
   cid => `https://ipfs.io/ipfs/${cid}`,
   cid => `https://dweb.link/ipfs/${cid}`,

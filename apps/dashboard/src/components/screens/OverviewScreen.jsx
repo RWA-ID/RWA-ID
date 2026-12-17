@@ -110,7 +110,7 @@ export default function OverviewScreen({ project, projectId, go, protocolFeePerc
               <div className="kv-row"><span>Treasury</span><a href={explorerAddress(project.treasury)} target="_blank" rel="noreferrer">{shortAddress(project.treasury)}</a></div>
               <div className="kv-row"><span>Allowlist root</span><span>{shortHash(project.merkleRoot, 8, 6)}</span></div>
               <div className="kv-row"><span>Proof set (IPFS)</span>
-                {saved?.cid ? <a href={`https://ipfs.onchain-id.id/ipfs/${saved.cid}`} target="_blank" rel="noreferrer">{saved.cid.slice(0, 10)}…</a>
+                {saved?.cid ? <a href={`https://ipfs.hectormorel.xyz/ipfs/${saved.cid}`} target="_blank" rel="noreferrer">{saved.cid.slice(0, 10)}…</a>
                   : <span style={{ color: 'var(--faint)' }}>{proofState === 'loading' ? 'locating…' : proofState === 'idle' ? 'none published' : 'none matches root'}</span>}
               </div>
               <div className="kv-row"><span>Sponsor pool</span><span>{usd(project.sponsorBalance)} USDG</span></div>

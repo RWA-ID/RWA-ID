@@ -18,7 +18,7 @@ export function imageProblem(uri) {
 
 export function artUrl(uri) {
   if (!uri) return null
-  if (uri.startsWith('ipfs://')) return `https://ipfs.onchain-id.id/ipfs/${uri.slice(7)}`
+  if (uri.startsWith('ipfs://')) return `https://ipfs.hectormorel.xyz/ipfs/${uri.slice(7)}`
   if (uri.startsWith('ar://')) return `https://arweave.net/${uri.slice(5)}`
   return uri
 }
